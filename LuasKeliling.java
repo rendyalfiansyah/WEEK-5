@@ -3,10 +3,10 @@ public class LuasKeliling {
         Scanner Input = newScanner(system.in);
 
         System.out.print("Masukkan Alas Segitiga")
-        double alas = input.nextDouble();
+        double alas = ns.nextDouble();
 
-        System.out.print("Masukkan Tinggi Segitiga")
-        double tinggi = input.nextDouble();
+        System.out.print.("Masukkan Tinggi Segitiga")
+        double tinggi = ns /.nextDouble();
 
         double Luas = alas * tinggi;
         double Keliling + 3 alas;
